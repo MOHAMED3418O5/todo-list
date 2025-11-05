@@ -1,0 +1,216 @@
+  
+  *{
+    margin: 0;
+    padding: 0;
+  }
+  body {
+      font-family: "Cairo", sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding-top: 50px;
+      position: relative;
+  }
+.development{
+    width:90%;
+    background-color: #f00;
+    position: absolute;
+    top: 0px;
+    padding: 10px;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.326);
+}
+.development p {
+    display: inline;
+}
+  .container {
+      width: 320px;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     
+     
+  }
+
+  h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+  }
+
+  .input-area {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+  }
+
+  .task {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      font-size: 16px;
+  }
+
+  .btu {
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+  }
+
+  .btu:hover {
+      background: #43a047;
+  }
+
+  .tasks {
+      margin-top: 10px;
+  }
+
+  .tasks .task-item {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      transition: 0.3s;
+  }
+
+  .tasks .task-item.done {
+      background: #c8e6c9;
+      text-decoration: line-through;
+      color: #555;
+  }
+
+  .tasks .task-item button {
+      background: red;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-right: 5px;
+  }
+
+  .tasks .task-item button:hover {
+      background: darkred;
+  }
+
+  .clear-btn {
+      background: #f44336;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      width: 100%;
+      font-weight: bold;
+      margin-top: 10px;
+  
+      cursor: pointer;
+      transition: 0.3s;
+  }
+
+  .clear-btn:hover {
+      background: #d32f2f;
+  }
+
+  /* 🔢 العداد التنازلي */
+  .counter {
+      text-align: center;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+      font-size: 18px;
+  }
+
+  .counter span {
+      color: #4caf50;
+      font-size: 20px;
+  }
+  .edit{
+    display: none;
+  }
+  .random{
+
+    width:329px;
+    height: 170px;
+        background: rgb(255, 255, 255);
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.265);
+        position: absolute;
+        top: 300px;
+        margin-top: 35px;
+       
+  }
+  .random h2{
+    
+    color: #f00;
+  }
+  #spans{
+    position: relative;
+  }
+  #span{
+    width: 280px;
+    height: 50px;
+    background-color: #c2c2c274;
+    display: inline-block;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.13);
+    border-radius: 20px;
+   margin-right: -80px;
+    padding-top: 5px;
+    
+    
+  }
+  #difficulty,
+  #category{
+   width: 150px;
+        height: 20px;
+        background-color: #ffffff;
+        padding: 5px;
+border-radius: 10px;
+box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.377) ;
+margin-left: 10px;
+
+position: absolute;
+top: 100px;
+  }
+   #difficulty{
+position: absolute;
+right: 55%;
+   }
+   #category{
+    position: absolute;
+        right: 1%;
+   }
+   #ch-button{
+    position: absolute;
+    right:81% ;
+    top: -2px;
+    padding: 20px;
+    width: 80px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 800;
+    background-color: rgb(255, 40, 40);
+    color: #fff;border: none;
+   }
+        #ch-button:hover{
+          transform: scale(1.1) ;
+          transition: 1.5s;
+          background-color: #000000;
+        }

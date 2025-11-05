@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="edit.css">
+  <title>قائمة المهام</title>
+</head>
+
+<body>
+  <div class="development"><p>MOHAMED-YASSER (2025)</p> Designed and developed by </div>
+  <div class="container" >
+    <h1>📋 قائمة المهام</h1>
+    <div class="input-area">
+      <input type="text" class="task" placeholder="اكتب المهمة هنا..." />
+      <button class="btu">إضافة</button>
+    </div>
+    <div class="tasks"></div>
+    <button class="clear-btn">🗑 حذف كل المهام</button>
+    <div class="counter">المتبقي من المهام: <span id="remaining">0</span></div>
+  
+  </div>
+<div class="random">
+  <center>
+<h2>❤😉 تحديات</h2>
+<div id="spans">
+  <button id="ch-button" onclick="generateChallenge()">تحدي </button>
+  <span id="span">التحدي</span>
+  <span id="category">التصنيف:</span>
+  <span id="difficulty">المستوى:</span>
+</div>
+</div>
+
+ 
+</body>
+<script src="main.js"></script>
+<script src="tasks.js"></script>
+</html>
